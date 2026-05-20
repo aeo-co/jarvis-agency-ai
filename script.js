@@ -1,6 +1,6 @@
 // Point this to your active n8n webhook URL
 // const webhookUrl = "https://aeoworkflow.duckdns.org/webhook-test/e4bf883b-a430-4c5d-87e8-c1e3de456f92";
-const webhookUrl = "https://n8n-smartmarketer.duckdns.org/webhook/e4bf883b-a430-4c5d-87e8-c1e3de456f92";
+const webhookUrl = "https://n8n-smartmarketer.duckdns.org/webhook/master-brain";
 
 let messageHistory = [];
 
